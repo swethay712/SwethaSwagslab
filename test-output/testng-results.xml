@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-03T16:26:37 IST" name="Default suite" finished-at="2025-11-03T16:26:54 IST" duration-ms="17641">
+    <groups>
+    </groups>
+    <test started-at="2025-11-03T16:26:37 IST" name="Default test" finished-at="2025-11-03T16:26:54 IST" duration-ms="17641">
+      <class name="swagPack.Loginpage">
+        <test-method is-config="true" signature="OpenURL()[pri:0, instance:swagPack.Loginpage@dd05255]" started-at="2025-11-03T16:26:24 IST" name="OpenURL" finished-at="2025-11-03T16:26:37 IST" duration-ms="12357" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- OpenURL -->
+        <test-method signature="loginTest()[pri:1, instance:swagPack.Loginpage@dd05255]" started-at="2025-11-03T16:26:37 IST" name="loginTest" finished-at="2025-11-03T16:26:43 IST" duration-ms="5853" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+        <test-method signature="ItemsBelow10Dollars()[pri:2, instance:swagPack.Loginpage@dd05255]" started-at="2025-11-03T16:26:43 IST" name="ItemsBelow10Dollars" finished-at="2025-11-03T16:26:54 IST" duration-ms="11650" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ItemsBelow10Dollars -->
+        <test-method is-config="true" signature="closeURL()[pri:0, instance:swagPack.Loginpage@dd05255]" started-at="2025-11-03T16:26:55 IST" name="closeURL" finished-at="2025-11-03T16:26:56 IST" duration-ms="1013" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeURL -->
+      </class> <!-- swagPack.Loginpage -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
